@@ -75,7 +75,7 @@ A free-to-play trucking tycoon game that runs in the browser and on Android with
 
 `Next.js` `Three.js` `.NET` `PostgreSQL` `Redis`
 
-**[🌐 Website](https://convoy.fktyazilim.com/)** · **[ Play Store](https://play.google.com/store/apps/details?id=com.fktyazilim.convoytycoon)** · ** App Store** _(coming soon)_
+**[🌐 Website](https://convoy.fktyazilim.com/)** · **[ Play Store](https://play.google.com/store/apps/details?id=com.fktyazilim.convoytycoon)** · **[ App Store](https://apps.apple.com/us/app/convoy-tycoon-trucking-game/id6822724560)**
 
 </td>
 </tr>
